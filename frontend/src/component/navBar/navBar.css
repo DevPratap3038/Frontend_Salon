@@ -1,0 +1,301 @@
+:root {
+  --primary-color: #0d6efd;
+  --fs-100:0.650rem;
+  --fs-200:1.125rem;
+  --fs-300:1.325rem;
+  --fs-400:1.625rem;
+  --fs-500:2rem;
+  --fs-600:2.325rem;
+  --fs-700:3rem;
+  --fs-800:3.125rem
+
+
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+
+/* mobile first aproch */
+
+.navBar{
+    background-color: #FFFFFF;
+    color: black;
+    width: 100%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+}
+.navBar h1{
+    text-transform: uppercase;
+    font-size: var(--fs-300);
+ }
+
+.navBar a{
+    color: black;
+    text-decoration: none;
+    font-size: var(--fs-100);
+ }
+/* button for login/signup */
+.button{
+    border-radius: 5px;
+    font-size: var(--fs-100);
+    background: var(--primary-color);
+    border:none;
+    min-width: fit-content;
+    padding: 10px 15px;
+    transition: transform 0.2s;
+}
+.button:hover{
+    animation-duration: 500ms;
+    background: #0062b3;
+    
+}
+.button:active{
+    transform: scale(0.95);
+}
+
+.mob-min-navBar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.min-navBar{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.items{
+    display: flex;
+    min-width: fit-content;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    padding: 2px 5px;
+    gap: 1em;
+}
+
+.items a{
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+}
+.menu-toggle {
+    display: flex; 
+    background: none;
+    border: none;
+    color: black;
+}
+/* toggle in phones */
+.toggleWindow{
+    color: black;
+    background: white;
+    /* background-color:rgba(255, 255, 255, 0.3); */
+    /* backdrop-filter: blur(10px); */
+    width: 100%;
+    height: 40%;
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    /* bottom: ; */
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* login pop up ---------------------------- */
+.login{
+    color: black;
+    background-color:rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    justify-content: center;
+    align-items: center;
+
+}
+.login-container{
+    background: white;
+    width: fit-content;
+    height: fit-content;
+    box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.8);
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+.form{
+    background: white;
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 15px;
+}
+.log-header{
+    width: 100%;
+    display:flex;
+    align-items:space-around;
+    justify-content:space-around;
+}
+.log-heading-h2{
+    font-size: 2.5em;
+}
+.log-heading-contaner{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+.log-welcome{
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+.log-text{
+    padding: 0;
+    margin: 0;
+}
+
+
+/* ---------------------phone call box */
+
+.log-phone-container{
+    margin:2vh 0;
+    position: relative;
+}
+
+.log-phone-container label{
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    left: 15px;
+    font-size: 1.2em;
+    pointer-events: none;
+    color: black;
+    padding: 0 5px;
+    transition: .5s;
+}
+.log-input-number{
+    width: 30vw;
+    height: 60px;
+    color: black;
+    font-size: 1.2em;
+    padding: 0 15px;    
+    /* margin: 0 2px; */
+    border: 2px solid rgb(220,223,223);
+    background: transparent;
+    outline: none;
+    border-radius: 5px;
+
+}
+
+.log-input-number:focus{
+    border: #0076D7 solid 2px;
+}
+
+
+.log-phone-container input:focus~label,
+.log-phone-container input:valid~label{
+    top: 0;
+    color: #0076D7;
+    background-color: white;
+    font-size: 0.9em;
+}
+
+
+
+
+.agreeTerm-box{
+    display: flex;
+    gap: 2px;
+}
+.agreeTerm-box p{
+    display: block;
+    width: fit-content;
+}
+.agreeTerm-box input{
+    margin: 0px 1vw;
+}
+
+.skip-button{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    color: gray;
+    border:none
+}
+.skip-button:hover{
+    color:black
+}
+.button-already{
+    
+    border: none;
+    color: rgb(27, 27, 255) ;
+    background: none;
+    text-transform: uppercase;
+}
+
+.button-already:hover{
+    color: blue;
+    text-decoration: underline;
+}
+
+
+/* in phone how our application looks like */
+@media (min-width:750px) {
+    :root {
+  /* --primary-color:green; */
+  --fs-100:1.125rem;
+  --fs-200:1.325rem;
+  --fs-300:1.625rem;
+  --fs-400:2rem;
+  --fs-500:2.325rem;
+  --fs-600:3rem;
+  --fs-700:3.125rem;
+  --fs-800:3.225rem;
+    }
+    .min-navBar{
+        display:flex ;   
+        /* flex-direction: column; */
+    }
+
+    .menu-toggle {
+        display: none ;
+    }
+    .items{
+    display: flex;
+    flex-direction: row;
+    min-width: fit-content;
+    padding: 2px 5px;
+    gap: 1em;
+}
+    
+}
